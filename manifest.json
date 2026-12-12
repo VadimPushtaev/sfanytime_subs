@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "SF Anytime Custom Subtitles",
+  "version": "1.2.1",
+  "description": "Show a local SRT file alongside the subtitles in the SF Anytime player.",
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open custom subtitles on SF Anytime" }
+}
